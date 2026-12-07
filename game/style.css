@@ -1,0 +1,25 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #101623;
+  color: #e8e2cf;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#stage {
+  width: 960px;
+  margin: 18px auto;
+}
+#game-canvas {
+  display: block;
+  width: 960px;
+  height: 640px;
+  background: #1d2c47;
+  border: 3px solid #c9a86a;
+  border-radius: 6px;
+  cursor: pointer;
+}
+#hint-line {
+  font-size: 14px;
+  text-align: center;
+  color: #b9c4d6;
+}
